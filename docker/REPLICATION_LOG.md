@@ -103,7 +103,8 @@ about 3.7-4.1 Newton iterations. Cold-start medians were 2.8-4.1 us with 7-10 it
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/RAL/2026/repos/GVSRobotics__iDCOL
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/GVSRobotics__iDCOL.git
+cd GVSRobotics__iDCOL
 docker build --progress=plain -t osrr/gvsrobotics__idcol:demo .
 docker run --rm --name osrr_idcol osrr/gvsrobotics__idcol:demo                       # ~45 s
 docker run --rm --name osrr_idcol -e ERGODIC=full -e OCTAVE=0 osrr/gvsrobotics__idcol:demo   # paper benchmark, ~2.5 min
