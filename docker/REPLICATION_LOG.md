@@ -10,7 +10,7 @@ ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/run_demo.sh, docker/check_derivatives.cpp, docker/CMakeLists.txt, docker/build_mex_octave.sh, docker/octave_main.m, docker/octave_shim/matrix.h, docker/octave_compat/lighting.m
 base_image: ubuntu:24.04
-gpu_required: no
+gpu_required: "no"
 data: synthetic (shapes and poses generated in code)
 demo: upstream main/test_support/test_ray examples, analytical-Jacobian + IFT-sensitivity finite-difference check over 25 shape pairs, ergodic warm/cold timing benchmark (32 cases), MATLAB main.m via Octave MEX
 run_command: docker build -t osrr/gvsrobotics__idcol:demo . && docker run --rm --name osrr_idcol osrr/gvsrobotics__idcol:demo
@@ -20,7 +20,7 @@ fixes: Octave MEX build script (build_mex.m uses MATLAB-only mex.getCompilerConf
 image_size: 1.35 GB
 build_minutes: 3
 work_minutes: 30
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
